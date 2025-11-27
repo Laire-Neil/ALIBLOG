@@ -1,0 +1,13 @@
+# Python Dependencies for EVSU-OC ALIBLOG
+
+# Core Libraries (included with Python)
+# - tkinter (GUI framework)
+# - sqlite3 (Database)
+
+# Required External Libraries
+qrcode[pil]==7.4.2      # QR code generation with PIL support
+Pillow==10.1.0          # Image processing library
+tkcalendar==1.6.1       # Date picker widget for admin panel
+
+# Optional but Recommended
+# python-barcode==0.15.1  # If you want to add barcode support in the future
